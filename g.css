@@ -1,0 +1,414 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #D3CBC0;
+}
+@font-face {
+    font-family: Magnetlight;
+    src: url(/MagnetTrial-ExtraLight-BF65f3b2c458ace.otf);
+}
+@font-face {
+    font-family: magnetregular;
+    src: url(/MagnetTrial-Regular-BF65f3b2c4d8cea.otf);
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    padding: 0px 150px;
+    z-index: 1;
+    border-bottom:0.2px solid #717767;
+}
+nav p{
+    font-family: magnetlight;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 20%;
+
+    height: 100%;
+
+    line-height: 15px;
+}
+.logo p span{
+    font-weight: 800 !important;
+    font-family: magnetregular;
+}
+.nav-links{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-links p{
+    font-size: 12px;
+    color: #000;
+    font-weight: 600;
+}
+.button-container{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: end;
+}
+.credit-text{
+    display: flex;
+    gap: 5px;
+    margin-right: 15px;
+}
+.credit-text h4{
+    font-family: magnetlight;
+    font-size: 12px;
+    color: #717767;
+}
+.credit-svg{
+    border: 1px solid transparent;
+}
+.cart-svg,.profile-svg{
+    border: 1px solid #403F3D;
+    border-radius: 4px;
+    padding: 2px;
+    font-size: 28px;
+}
+main{
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+.hero img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+.overlay{
+    height: 100%;
+    width: 100%;
+    background-color: #00000000;
+    position: absolute;
+    top: 0;
+    padding-top: 120px;
+    padding-left: 150px;
+}
+.overlay h1{
+    width: 50%;
+    font-size: 60px;
+    font-family: magnetlight;
+    margin-bottom: 130px;
+}
+.card-container{
+   display: flex;
+   gap: 20px;
+   width: 100%;
+}
+.card{
+    height: 280px;
+    width: 280px;
+    background-color: rgba(255, 255, 255, 0.389);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    transition: all ease 0.3s;
+    position: relative;
+
+}
+.text-container p{
+    font-size: 26px;
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+
+}
+.text-container{
+    height: 4vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.card:hover{
+    background-color: #FFFDF5;
+}
+.card:hover p{
+    margin-top: -20%;
+}
+.pragaraph-container{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2px;
+    bottom: 40%;
+    z-index: 9999;
+}
+.pragaraph-container .para {
+    width: 100%;
+    height: 2vh;
+    background-color: red;
+    position: relative;
+
+}
+.pragaraph-container .para h4{
+    font-size: 12px;
+    position: absolute;
+    width: 100%;
+    height: 2vh;
+    left: 0;
+    top: 0;
+    
+    font-family: magnetlight;
+    transition: all ease 0.3s;
+    opacity: 1;
+}
+.card:hover .pragaraph-container .para h4{
+
+}
+.card:hover .pragaraph-container .para h4{
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f6f6f6;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: #2e7d32;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-box input {
+  padding: 8px 12px;
+  width: 250px;
+  border: none;
+  border-radius: 4px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+  height: 350px;
+  background: linear-gradient(to right, #66bb6a, #43a047);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  padding: 12px 25px;
+  border: none;
+  background-color: white;
+  color: #2e7d32;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.hero-content button:hover {
+  background-color: #e8f5e9;
+}
+
+/* CATEGORIES */
+.categories {
+  padding: 40px;
+  text-align: center;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.category-card {
+  padding: 30px;
+  background-color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.products {
+  padding: 40px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.product-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.product-card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  background-color: #2e7d32;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.product-card button:hover {
+  background-color: #1b5e20;
+}
+
+/* OFFERS */
+.offers {
+  padding: 40px;
+  background-color: #fff3e0;
+  text-align: center;
+}
+
+.offer-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.offer-card {
+  padding: 20px;
+  background-color: #ffcc80;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #2e7d32;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.footer-content p {
+  margin-top: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+}

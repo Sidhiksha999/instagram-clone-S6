@@ -1,0 +1,403 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  color: #1D1D1B;
+}
+@font-face {
+  font-family: Magnetlight;
+  src: url(/MagnetTrial-ExtraLight-BF65f3b2c458ace.otf);
+}
+
+main{
+  width: 100%;
+  position: relative;
+  /* overflow: hidden; */
+}
+nav{
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  padding: 0px 100px;
+  justify-content: space-evenly;
+  position: fixed;
+  border-bottom: 0.3px solid #6c6c64;
+  z-index: 10;
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+.nav-links{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+}
+.nav-links p{
+  font-family: magnetlight;
+  font-size: 12px;
+  font-weight: 800;
+  color: black;
+}
+.icons{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: end;
+  height: 100%;
+  width: 30%;
+
+
+}
+.credit-container{
+  display: flex;
+  gap: 5px;
+  font-family: magnetlight;
+  font-size: 12px;
+}
+.cartsvg,.profilesvg{
+  border: 1px solid #1D1D1B;
+  border-radius: 2px;
+  padding: 2px;
+}
+.svg-icons{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hero{
+  height: 100vh;
+  width: 100%;
+  background-color: #6c6c64;
+  position: relative;
+
+
+}
+.hero img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.overlay{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  padding: 0px 170px;
+  padding-top: 100px;
+  padding-bottom: 40px;
+}
+.overlay h1{
+  font-size: 60px;
+  font-family: magnetlight;
+  width: 60%;
+}
+.card-container{
+  display: flex;
+  gap: 20px;
+}
+.card {
+  height: 280px;
+  width: 280px;
+  background-color: rgba(255, 255, 255, 0.42);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  transition: all ease 0.1s;
+  position: relative;
+}
+.text-container p{
+  font-size: 26px;
+  font-family: magnetlight;
+  font-weight: 600;
+  transition: all ease 0.3s;
+}
+
+.card:hover{
+  background-color: #FFFDF5;
+}
+.text-container{
+  height: 4vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card:hover .text-container p{
+  margin-top: -20%;
+}
+.para-container{
+  width: 100%;
+  position: absolute;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 5px;
+  top: 10%;
+
+
+}
+.para-text-container{
+  gap: 20px;
+   
+  font-size: 15px;
+  position: relative;
+  height: 2vh;
+  width: 100%;
+  overflow: hidden;
+}
+.para-text-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+  position: absolute;
+  left: 10px;
+  bottom: -100%;
+  transition: all ease 0.5s;
+}
+
+.card:hover .para-text-container p{
+  bottom: 0;
+}
+.line-horizontal{
+  height: 1px;
+  width: 0%;
+  background-color: #000;
+  position: absolute;
+  bottom: 20%;
+  left: 10px;
+  transition: all ease 0.5s;
+}
+.card:hover .line-horizontal{
+  width: 90%;
+}
+.button-container{
+  position: absolute;
+  display: flex;
+  bottom: 5%;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0px 10px;
+  opacity: 0;
+  transition: all ease 0.5s;
+}
+.button-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+
+}
+.card:hover .button-container{
+  opacity: 1;
+  bottom: 7%;
+}
+.marquee{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    /* background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center; */
+    overflow: hidden;
+}
+.marquee img{
+    height: 100%;
+    width: 100%;
+    object-position:center ;
+    object-fit: cover;
+    scale: 0.8;
+}
+.overlay-m{
+    height: 100%;
+    width: 100%;
+    background-color: transparent;
+    position: absolute;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+}
+.mdivs{
+    height: 10vh;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+        gap: 280px;
+      
+
+
+}
+.maqc{
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 300px;
+    /* background-color: yellow; */
+    animation: Aditi 10s infinite linear;
+    
+}
+.maqc h1{
+    font-size: 35px;
+    font-weight: 700;
+}
+.maq-fit{
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+        animation: Sidhiksha 10s infinite linear;
+
+}
+@keyframes Sidhiksha {
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+    
+}
+
+.maq-fit2{
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+        animation: Sidhiksha 10s infinite linear;
+
+}
+/* 
+.image-cont{
+ 
+  height: 100vh;
+  width: 100%;
+  background-color: #6c6c64;
+   position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+}
+.image-cont img{
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  object-fit: cover;
+}
+
+.cards:hover {
+  height: 380px;
+  width: 380px;
+}
+.cards{
+  z-index: 2;
+  height: 250px;width: 250px;
+}
+
+.card1:hover ~.a{
+  opacity: 1;
+}
+
+ */
+.image-container{
+    height: 100vh;
+    width: 100%;
+    background-color:#DFDAC6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+.image-container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    opacity: 0;
+    transition: all ease 0.5s;
+}
+.cardi{
+    height: 250px;
+    width: 250px;
+    background-color: yellow;
+    border-radius: 20px;
+    z-index: 2;
+    transition: all ease 0.5s;
+
+}
+.cardi:hover{
+    height: 350px;
+    width: 350px;
+}
+.cardi1:hover ~ .image1{
+    opacity: 1;
+}
+.cardi2:hover ~ .image2{
+    opacity: 1;
+}
+.cardi3:hover ~ .image3{
+    opacity: 1;
+}
+
+
+
+@media (max-width: 1200px) {
+  .nav-links{
+    display: none;
+  }
+   .cardi{
+    height:170px;
+    width: 170px;
+     
+   }
+   nav{
+        background-color: #f4dddd;
+        text-decoration: dashed;
+
+   }
+
+
+   h1{
+    font-size: 200px;
+   }
+}
+
+.commited{
+  height: 500px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.sentence{
+  font-size: 40px;
+  font-family: Magnetlight;
+}
+.remark{
+  
+}
